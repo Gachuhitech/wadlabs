@@ -26,7 +26,7 @@ php/
     <tr>
       <td><b>Information</b></td>
       <td width="50%" rowspan="4">
-        <img alt="Photo" src="assets/images/REPLACE_WITH_IMAGE_NAME.EXT" />
+        <img alt="Photo" src="assets/images/shanice.jpeg" />
       </td>
     </tr>
     <tr>
