@@ -213,7 +213,7 @@ section:hover{
    border-left-color: var(--col-cyan);
 }
 
-p{
+p,h4{
    color:var(--col-cream);
 }
 
@@ -236,6 +236,29 @@ main i{
 
    }
 
+   main ul,main ol{
+      padding-left:24px;
+      color:var(--col-cream);
+   }
+
+   main li{
+      margin-left:4px;
+   }
+/* pseudo class selector (state )*/
+
+li:first-child {
+   color:var(--col-pink-soft);
+   font-weight: bold;
+}
+
+/*psuedo-element selector (part of an element )*/
+main  ul li::marker{
+   color:var(--col-cyan);
+}
+
+main ol li::marker{
+   color:var(--col-coral);
+}
 
 
 
