@@ -1,24 +1,24 @@
-let age=20;
-var Course="BBIT";
-const university="Strathmore";
+//let age=20;
+//var Course="BBIT";
+//const university="Strathmore";
 
 /*Redeclare */
 /*let age=40;*/
-var Course="BBIT";
-const university="Strathmore";
+//var Course="BBIT";
+//const university="Strathmore";
 
 /*Reassign */
-let age=19;
-var Course="BCOM";
-const university="Daystar";
-var day="6th";
+//let age=19;
+//var Course="BCOM";
+//const university="Daystar";
+//var day="6th";
 
-if(true){
-let time="11:30";
-var day="4th";
-const year=2026;
-}
-console.log(time);
+//if(true){
+//let time="11:30";
+//var day="4th";
+//const year=2026;
+
+//console.log(time);
 
 //scope (const,let-block)var,global
 
@@ -30,7 +30,7 @@ console.log(time);
  * @param {int} height
  * @param {int } width
  * @return {int} area 
- * 
+ * documentation
  */
 
 function calculateArea(height,width){
@@ -62,3 +62,104 @@ console.log(add( 4 ,2))
 const multiply =(x,y) =>x*y;
 
 console.log(multiply(2,5));
+
+/** JavaScript Arrays */
+const scores=[45,56,67,67,78];
+
+//access array_name[index]
+//78
+console.log(scores[4]);
+//67
+console.log(scores[2]);
+//45
+console.log(scores[0]);
+//56
+console.log(scores[1]);
+let student_name =["omondi","wafula","kiprotich","nyambane","toipan"];
+
+//print out kiprotich on the console window
+console.log(student_name[2]);
+
+let governors=[
+
+   [47,"Johnson Sakaja"],
+   [1,"Abdullswamad Sherrif"],
+   [21,"Irungu Kang'ata"]
+];
+// The governor of county number 1 is Abdullswamad Sherrif
+console.log("The governor of county number ", governors[1][0], "is", governors[1][1]);
+
+
+//map (perform an operation on each element )
+ const doubled = scores.map(x => x * 2); // multiply each score by 2
+console.log(doubled);
+
+//properties
+//The class has j students(student_name)
+console.log("The class has " ,student_name.length,"students");
+
+//Kenya has b governors
+console.log("Kenya has", governors.length,"governors");
+
+//for 
+for(let index in scores){
+    console.log(scores[index]);
+}
+
+//for of 
+for(let score of scores){
+    console.log(score);
+}
+
+//forEach 
+scores.forEach(function (score){
+    console.log("score:", score);
+});
+
+
+const student ={
+    name:"Alice",
+    age:20,
+    passed:true,
+    grade:'A',
+    "admission number":183380,
+    course:"BBIT",
+    group:"2A",
+    attendance: 20,
+    addAttendance:function(){
+        this.attendance =this.attendance + 1;
+        //this.attendance +1;
+    }
+};
+
+//accessing items
+//student name
+console.log('My name is ',
+    student.name,"from",
+    student["admission number"],
+    "university"
+);
+//a method in the object 
+student.addAttendance(); // add attendance by 1
+console.log(student.attendance); //21
+
+//array of objects
+let bbit_2b_students =[
+    {adm:223251, name :"Blessing"},
+    {adm:192977,name:"Ryan"},
+    {adm:222024, name:"Ambrose"},
+    {adm:220941, name:"Neema"}
+];
+//@TODO :Show looping of objects 
+//Print out the names of all students in bbit 2b using a loop
+bbit_2b_students.forEach(function(student){
+    console.log(student)
+
+//getting the keys of an object as an array
+//console.log(student.keys())
+
+//getting the values of an object as an array
+//console.log(student.values())
+
+//getting both keys and values of an object as an array
+//console.log(student.entries())
