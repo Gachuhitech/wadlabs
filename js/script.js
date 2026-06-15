@@ -150,16 +150,19 @@ let bbit_2b_students =[
     {adm:222024, name:"Ambrose"},
     {adm:220941, name:"Neema"}
 ];
-//@TODO :Show looping of objects 
-//Print out the names of all students in bbit 2b using a loop
+ 
+//Print out the name of all students in biit 2b using a loop
 bbit_2b_students.forEach(function(student){
-    console.log(student)
+    console.log(student.name);
+});
 
+//@TODO :Show looping of objects
 //getting the keys of an object as an array
 //console.log(student.keys())
+console.log(Object.keys(student));
 
 //getting the values of an object as an array
-//console.log(student.values())
+console.log(Object.values(student));
 
 //getting both keys and values of an object as an array
-//console.log(student.entries())
+console.log(Object.entries(student));
