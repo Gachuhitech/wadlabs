@@ -161,8 +161,37 @@ bbit_2b_students.forEach(function(student){
 //console.log(student.keys())
 console.log(Object.keys(student));
 
+
 //getting the values of an object as an array
 console.log(Object.values(student));
 
 //getting both keys and values of an object as an array
 console.log(Object.entries(student));
+
+/*DOM - Document Object Model (tree-like) */
+console. log(document);
+
+//Elements on our page (variables)
+const heading = document.querySelector("#mainHeading");
+console.log(heading);
+
+const previewImage = document.querySelector("img");
+console.log(previewImage);
+
+const aboutSection = document.getElementById('about');
+console.log(aboutSection);
+
+// all the sections
+const allSections = document.querySelectorAll('section');
+console.log(allSections);
+
+const allNavLinks = document.querySelectorAll("nav a");
+console.log(allNavLinks);
+
+//getting an element
+let aboutParagraph = document.querySelector("#about p");
+
+//change its text 
+aboutParagraph.textContent = " This text was changed!";
+aboutParagraph.style.color = "red";
+
