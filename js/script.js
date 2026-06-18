@@ -195,3 +195,46 @@ let aboutParagraph = document.querySelector("#about p");
 aboutParagraph.textContent = " This text was changed!";
 aboutParagraph.style.color = "red";
 
+//setting/setter- updating  the page from js
+//via the DOM
+previewImage.setAttribute("title","New Title of Image");
+previewImage.setAttribute("alt","New alternate text for the image");
+console.log(previewImage.alt);
+console.log(previewImage.title);
+
+//Event Handling - Events (user events- click key events ,scroll)
+
+//get the element of interest - button with an id of changeTextBtn
+let changeTextBtn = document.querySelector("#changeTextBtn");
+let demoText = document.querySelector("#demoText");
+
+//we are handling the click event for the button with an id of changeTextBtn
+changeTextBtn.addEventListener("click",function(event){
+    console.log("someone clicked me!");
+    demoText.textContent="i have been changed when you clicked";
+    demoText.style.color="orange";
+    demoText.style.fontSize="16px";
+});
+
+//use case 2 
+let highlightSectionsBtn=document.querySelector("#highlightSectionsBtn");
+highlightSectionsBtn.addEventListener("click",function(event){
+    //one
+    document.querySelector("#about").classList.toggle("section-highlight");
+
+
+    //highlight all the sections
+   // document.querySelectorAll("section").classList.toggle("section-highlight");
+
+   document.querySelectorAll("section").forEach(function(section){
+    section.classList.toggle("section-highlight");
+
+   });
+
+});
+
+//get the textbox with id nameInput
+document.querySelector("#nameInput").addEventListener("input",function(event){
+    document.querySelector("#nameOutput").textContent =
+    "Hello " +document.querySelector("#nameInput").value +"!";
+});
