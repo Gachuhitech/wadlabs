@@ -280,11 +280,11 @@ document.addEventListener("keydown",function(event){
 });
 
 //CASE 6 -todo list ,wish list
-let wishListInput =document.querySelector("#wishListInput");
-let wishListButton = document.querySelector("#wishListButton");
+let wishListInput =document.querySelector("#wishlistInput");
+let wishListButton = document.querySelector("#wishlistForm button");
 //<ul></ul>
 
-let wishListItems =document.querySelector("#wishListItems");
+let wishListItems =document.querySelector("#wishlistItems");
 wishListButton.addEventListener("click",function(event){
     //prevent the form from being submitted
     event.preventDefault();
