@@ -398,7 +398,5 @@ resetBtn.addEventListener("click",event=>{
     document.querySelectorAll("section").forEach(function(section){
     //section.classLst.toggle("section-highlight") ;   
     section.classList.remove("section-highlight");
-
-
-
+  });
 });
